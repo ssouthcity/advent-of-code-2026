@@ -1,0 +1,31 @@
+cabal-version:      3.0
+name:               aoc2026
+version:            0.1.0.0
+license:            Unlicense
+license-file:       LICENSE
+author:             Stian Sørby
+maintainer:         51554341+ssouthcity@users.noreply.github.com
+build-type:         Simple
+extra-doc-files:
+    README.md
+
+common extensions
+    default-language: GHC2021
+
+common ghc-options
+    ghc-options: -Wall -Widentities
+
+common rts-options
+    ghc-options: -rtsopts -threaded "-with-rtsopts=-N"
+
+common day
+    import:           extensions
+    import:           ghc-options
+    import:           rts-options
+    build-depends:    base ^>=4.21.3.0
+    default-language: Haskell2010
+
+executable day01
+    import:         day
+    hs-source-dirs: app
+    main-is:        Day01.hs
