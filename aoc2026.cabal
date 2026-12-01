@@ -9,23 +9,37 @@ build-type:         Simple
 extra-doc-files:
     README.md
 
-common extensions
+common base
     default-language: GHC2021
+    ghc-options: -Wall -Widentities -rtsopts -threaded "-with-rtsopts=-N"
+    default-extensions:
+      OverloadedStrings
+      LambdaCase
+    build-depends:
+      , base ^>=4.21.3.0
+      , containers ^>=0.7
+      , text ^>=2.1.4
 
-common ghc-options
-    ghc-options: -Wall -Widentities
+library
+  import: base
+  hs-source-dirs: src
+  exposed-modules:
+    Day01
+    Day02
+    Day03
+    Day04
+    Day05
+    Day06
+    Day07
+    Day08
+    Day09
+    Day10
+    Day11
+    Day12
+    Solution
 
-common rts-options
-    ghc-options: -rtsopts -threaded "-with-rtsopts=-N"
-
-common day
-    import:           extensions
-    import:           ghc-options
-    import:           rts-options
-    build-depends:    base ^>=4.21.3.0
-    default-language: Haskell2010
-
-executable day01
-    import:         day
-    hs-source-dirs: app
-    main-is:        Day01.hs
+executable aoc2026
+  import:         base
+  hs-source-dirs: app
+  main-is:        Main.hs
+  build-depends:  aoc2026
