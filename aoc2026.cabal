@@ -36,6 +36,7 @@ library
     Day10
     Day11
     Day12
+    Days
     Solution
 
 executable aoc2026
@@ -43,3 +44,13 @@ executable aoc2026
   hs-source-dirs: app
   main-is:        Main.hs
   build-depends:  aoc2026
+
+test-suite spec
+  import:         base
+  type:           exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is:        Spec.hs
+  build-depends:
+    , aoc2026
+    , tasty ^>= 1.5.4
+    , tasty-hunit ^>= 0.10.2
