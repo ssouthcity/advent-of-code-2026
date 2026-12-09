@@ -87,6 +87,19 @@ main =
               [ testCase "example" $ check 5 part2 "examples/day05.txt" "35332647",
                 testCase "solution" $ check 5 part2 "inputs/day05.txt" "38265882"
               ]
+          ],
+        testGroup
+          "day08"
+          [ testGroup
+              "part1"
+              [ testCase "example" $ check 8 part1 "examples/day08.txt" "dceacbed",
+                testCase "solution" $ check 8 part1 "inputs/day08.txt" "jgbgqwfjgqnkfwbg"
+              ],
+            testGroup
+              "part2"
+              [ testCase "example" $ check 8 part2 "examples/day08.txt" "edebcaac",
+                testCase "solution" $ check 8 part2 "inputs/day08.txt" "kfjqgbwnkffwqgbw"
+              ]
           ]
       ]
 

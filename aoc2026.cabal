@@ -19,6 +19,7 @@ common base
       , base ^>=4.21.3.0
       , containers ^>=0.7
       , text ^>=2.1.4
+      , megaparsec ^>= 9.7.0
 
 library
   import: base
